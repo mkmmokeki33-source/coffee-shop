@@ -1,1 +1,6 @@
 We Love Coffee
+<<<<<<< HEAD
+we know nothing but coffee
+=======
+we good coffee comes first
+>>>>>>> staging
